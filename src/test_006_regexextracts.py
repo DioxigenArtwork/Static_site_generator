@@ -38,5 +38,7 @@ class TestRegexExtract(unittest.TestCase):
             "This is text with an [image](https://i.imgur.com/zjjcJKZ.png)"
         )
         self.assertListEqual([], matches)
+
+    
 if __name__ == "__main__":
     unittest.main()
