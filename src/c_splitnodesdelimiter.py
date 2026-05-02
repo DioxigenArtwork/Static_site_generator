@@ -18,3 +18,12 @@ def split_nodes_delimiter(old_nodes, delimiter, text_type):
             else:
                 new_nodes.append(TextNode(part, text_type))
     return new_nodes
+
+def split_nodes_bold(old_nodes):
+    return split_nodes_delimiter(old_nodes, "**", TextType.BOLD)
+
+def split_nodes_italic(old_nodes):
+    return split_nodes_delimiter(old_nodes, "_", TextType.ITALIC)
+
+def split_nodes_code(old_nodes):
+    return split_nodes_delimiter(old_nodes, "`", TextType.CODE)
