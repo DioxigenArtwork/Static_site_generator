@@ -113,9 +113,5 @@ This is a third item"""),
 4. This is a third item"""), 
         BlockType.PARAGRAPH)
 
-
-        
-
-
 if __name__ == "__main__":
     unittest.main()
