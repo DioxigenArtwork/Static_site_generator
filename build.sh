@@ -1,1 +1,1 @@
-python3 src/main.py "DioxigenArtwork/Static_site_generator/"
+python3 src/main.py "/Static_site_generator"
